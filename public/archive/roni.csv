@@ -919,4 +919,5 @@ year,season,center_month,center_month_name,time_fractional_year,roni_anomaly_c,e
 2026,MJJ,6,Jun,2026.4583,0.97,El Nino
 2026,JJA,7,Jul,2026.5417,1.36,El Nino
 2026,JAS,8,Aug,2026.6250,1.69,El Nino
-2026,ASO,9,Sep,2026.7083,1.97,El Nino
+2026,ASO,9,Sep,2026.7083,2.01,El Nino
+2026,SON,10,Oct,2026.7917,2.15,El Nino
