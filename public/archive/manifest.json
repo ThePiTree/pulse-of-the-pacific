@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 04:58:00 UTC",
+  "generated": "2026-12-11 08:01:41 UTC",
   "site": "https://elninotracker.org/archive/",
   "files": [
     "enso_monthly_merged.csv",
@@ -19,7 +19,7 @@
     "index.html"
   ],
   "stats": {
-    "generated": "2026-12-08 04:58:00 UTC",
+    "generated": "2026-12-11 08:01:41 UTC",
     "oni_n": 922,
     "oni_span": "DJF 1950 → SON 2026",
     "oni_latest": "SON 2026",
@@ -32,13 +32,13 @@
     "heat_n": 575,
     "heat_span": "Jan 1979 → Nov 2026",
     "merged_n": 924,
-    "vint_rows": 5707,
+    "vint_rows": 5708,
     "vint_start": "2026-08-17",
     "rev_oni": 1,
     "rev_roni": 2,
     "rev_wksst": 8,
     "rev_soi": 0,
     "rev_heat": 4,
-    "runs_n": 35
+    "runs_n": 36
   }
 }
