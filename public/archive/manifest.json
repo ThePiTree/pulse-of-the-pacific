@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15 12:35:43 UTC",
+  "generated": "2026-12-17 20:31:15 UTC",
   "site": "https://elninotracker.org/archive/",
   "files": [
     "enso_monthly_merged.csv",
@@ -19,7 +19,7 @@
     "index.html"
   ],
   "stats": {
-    "generated": "2026-12-15 12:35:43 UTC",
+    "generated": "2026-12-17 20:31:15 UTC",
     "oni_n": 922,
     "oni_span": "DJF 1950 → SON 2026",
     "oni_latest": "SON 2026",
@@ -39,6 +39,6 @@
     "rev_wksst": 8,
     "rev_soi": 0,
     "rev_heat": 4,
-    "runs_n": 37
+    "runs_n": 38
   }
 }
